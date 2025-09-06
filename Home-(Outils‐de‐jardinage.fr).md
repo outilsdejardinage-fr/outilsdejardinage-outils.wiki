@@ -60,13 +60,13 @@ Disponibles en version manuelle, à pression ou sur chariot, nos pulvérisateurs
 
 Les gants sont souvent négligés, et pourtant ils sont essentiels. Ils protègent les mains contre :
 
-les coupures lors de la taille,
+* les coupures lors de la taille,
 
-les échardes et épines,
+* les échardes et épines,
 
-la terre et l’humidité,
+* la terre et l’humidité,
 
-les produits utilisés au jardin.
+* les produits utilisés au jardin.
 
 Nos gants allient résistance et confort, avec des matériaux respirants et solides. Ils permettent de travailler longtemps sans douleur et avec une bonne précision, même pour des tâches fines comme la plantation ou la taille délicate.
 
