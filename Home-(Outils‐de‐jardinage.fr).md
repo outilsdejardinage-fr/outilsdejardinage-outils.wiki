@@ -74,15 +74,15 @@ Nos gants allient résistance et confort, avec des matériaux respirants et soli
 
 🔧 Conseils pratiques en jardinage
 
-Prendre soin des outils de jardin est tout aussi important que le travail réalisé avec eux.
+* Prendre soin des outils de jardin est tout aussi important que le travail réalisé avec eux.
 
-Choisissez correctement les outils pour le travail.
+* Choisissez correctement les outils pour le travail.
 
-Utilisez un outil approprié à la taille du jardin.
+* Utilisez un outil approprié à la taille du jardin.
 
-Assurez-vous que l'ergonomie de l'outil est favorable (poignée, poids).
+* Assurez-vous que l'ergonomie de l'outil est favorable (poignée, poids).
 
-Concentrez-vous sur la qualité générale de la lame et de la construction de l'outil.
+* Concentrez-vous sur la qualité générale de la lame et de la construction de l'outil.
 
 Pour entretenir correctement les outils :
 
