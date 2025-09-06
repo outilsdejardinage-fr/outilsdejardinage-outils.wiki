@@ -44,11 +44,11 @@ Ils offrent un aspect décoratif aux massifs et allées.
 
 Le contrôle des ravageurs est une activité d'entretien essentielle pour garantir la santé du jardin. Les pulvérisateurs sont utilisés pour :
 
-appliquer des contrôles de ravageurs et de maladies organiques
+* appliquer des contrôles de ravageurs et de maladies organiques
 
-distribuer des engrais foliaires
+* distribuer des engrais foliaires
 
-arroser délicatement les semis.
+* arroser délicatement les semis.
 
 Nos pulvérisateurs manuels, à pression et à chariot sont spécialement conçus pour résister aux conditions difficiles du jardin, tout en maintenant un prix accessible commercialement.
 
@@ -58,11 +58,11 @@ Nos pulvérisateurs manuels, à pression et à chariot sont spécialement conçu
 
 Déplacer des sacs de terre, des outils ou des récoltes peut être très fatigant. Les chariots de jardinage :
 
-aident au transport de charges très lourdes
+* aident au transport de charges très lourdes
 
-diminuent la quantité d'effort physique requis
+* diminuent la quantité d'effort physique requis
 
-aident à l'organisation des travaux de jardinage.
+* aident à l'organisation des travaux de jardinage.
 
 Tous nos chariots de jardin sont solides, stables et adaptés à tous les types de sol.
 
@@ -82,37 +82,37 @@ Concentrez-vous sur la qualité générale de la lame et de la construction de l
 
 Pour entretenir correctement les outils :
 
-Enlevez toute saleté après chaque utilisation.
+**Enlevez toute saleté après chaque utilisation.**
 
-Une application fréquente d'huile pour lame est encouragée.
+**Une application fréquente d'huile pour lame est encouragée.**
 
 Rangez les outils dans un endroit où l'humidité ne peut pas les atteindre. Conseils simples :
 
-Planifiez le travail pour chaque saison.
+**Planifiez le travail pour chaque saison.**
 
-Utilisez des paillis pour conserver l'eau.
+**Utilisez des paillis pour conserver l'eau.**
 
-Utilisez toujours les bons outils pour éviter la fatigue.
+**Utilisez toujours les bons outils pour éviter la fatigue.**
 
 **Ressources supplémentaires**
 
 En plus des produits mentionnés, Outils-de-jardinage.fr publie :
 
-Des guides détaillés (par exemple, comment choisir un sécateur, comment pailler un potager),
+**Des guides détaillés (par exemple, comment choisir un sécateur, comment pailler un potager),**
 
-Des comparaisons de produits équitables,
+**Des comparaisons de produits équitables,**
 
-Des articles pratiques concernant l'entretien du sol, la taille et le contrôle des ravageurs.
+**Des articles pratiques concernant l'entretien du sol, la taille et le contrôle des ravageurs.**
 
 **Contribution et communauté**
 
 Ce wiki est ouvert aux contributions. Vous pouvez :
 
-Suggérer des articles à ajouter,
+**Suggérer des articles à ajouter,**
 
-Commenter vos expériences avec les produits,
+**Commenter vos expériences avec les produits,**
 
-Signaler les éléments à améliorer.
+**Signaler les éléments à améliorer.**
 
 **Objectif : construire une communauté de jardiniers passionnés qui s'entraident.**
 
