@@ -28,43 +28,49 @@ Transmettre des connaissances utiles, simples et pratiques.
 
 **🛠️ Nos principales gammes de produits**
 
-**3.1 Paillis de bois**
+3.1 Sécateurs
 
-Chaque jardinier admettra que les paillis de bois sont un outil très utile en jardinage.
+Le sécateur est sans doute l’outil le plus utilisé dans un jardin. Il permet :
 
-Ils évitent l’évaporation et le développement de mauvaises herbes
+* de couper des branches fines et moyennes,
 
-Ils enrichissent la terre par leur décomposition
+* de tailler les arbustes et rosiers,
 
-Ils offrent un aspect décoratif aux massifs et allées.
+* de maintenir les plantes en bonne santé en supprimant le bois mort.
 
-**👉 Découvrez nos produits de paillis de bois**
+Nos modèles, comme le SécaPro™, sont conçus pour offrir une coupe nette, réduire la fatigue et durer dans le temps. Grâce à une ergonomie étudiée et à des lames de qualité, ils deviennent vite indispensables au quotidien.
 
-**3.2 Pulvérisateurs de jardin**
+👉 Exemple de produit : [SécaPro™ – Sécateur de précision](https://www.outils-de-jardinage.fr/products/secateur-jardinage-secapro)]
 
-Le contrôle des ravageurs est une activité d'entretien essentielle pour garantir la santé du jardin. Les pulvérisateurs sont utilisés pour :
+3.2 Pulvérisateurs
 
-* appliquer des contrôles de ravageurs et de maladies organiques
+Un jardin en bonne santé nécessite des soins réguliers. Les pulvérisateurs permettent :
 
-* distribuer des engrais foliaires
+* d’appliquer des traitements naturels contre les nuisibles,
 
-* arroser délicatement les semis.
+* de diffuser des engrais foliaires,
 
-Nos pulvérisateurs manuels, à pression et à chariot sont spécialement conçus pour résister aux conditions difficiles du jardin, tout en maintenant un prix accessible commercialement.
+* d’arroser en douceur des jeunes plants.
 
-**👉 Voir nos pulvérisateurs**
+Disponibles en version manuelle, à pression ou sur chariot, nos pulvérisateurs sont choisis pour leur robustesse et leur précision.
 
-**3.3 Chariots de jardinage**
+👉 [Voir nos pulvérisateurs](https://www.outils-de-jardinage.fr/collections/jardinage-pulverisateur-loutil-indispensable-pour-un-jardin-en-pleine-sante)
 
-Déplacer des sacs de terre, des outils ou des récoltes peut être très fatigant. Les chariots de jardinage :
+3.3 Gants de jardinage
 
-* aident au transport de charges très lourdes
+Les gants sont souvent négligés, et pourtant ils sont essentiels. Ils protègent les mains contre :
 
-* diminuent la quantité d'effort physique requis
+les coupures lors de la taille,
 
-* aident à l'organisation des travaux de jardinage.
+les échardes et épines,
 
-Tous nos chariots de jardin sont solides, stables et adaptés à tous les types de sol.
+la terre et l’humidité,
+
+les produits utilisés au jardin.
+
+Nos gants allient résistance et confort, avec des matériaux respirants et solides. Ils permettent de travailler longtemps sans douleur et avec une bonne précision, même pour des tâches fines comme la plantation ou la taille délicate.
+
+👉 Exemple de produit : [Gants de jardinage confortables et résistants](https://www.outils-de-jardinage.fr/products/gants-jardinage-anti-coupure-titanum-pro)
 
 **👉 Explorez nos chariots de jardinage**
 
@@ -82,9 +88,9 @@ Concentrez-vous sur la qualité générale de la lame et de la construction de l
 
 Pour entretenir correctement les outils :
 
-**Enlevez toute saleté après chaque utilisation.**
+* Enlevez toute saleté après chaque utilisation.
 
-**Une application fréquente d'huile pour lame est encouragée.**
+* Une application fréquente d'huile pour lame est encouragée.
 
 Rangez les outils dans un endroit où l'humidité ne peut pas les atteindre. Conseils simples :
 
