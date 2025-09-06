@@ -28,7 +28,7 @@ Transmettre des connaissances utiles, simples et pratiques.
 
 **🛠️ Nos principales gammes de produits**
 
-3.1 Paillis de bois
+**3.1 Paillis de bois**
 
 Chaque jardinier admettra que les paillis de bois sont un outil très utile en jardinage.
 
@@ -38,7 +38,7 @@ Ils enrichissent la terre par leur décomposition
 
 Ils offrent un aspect décoratif aux massifs et allées.
 
-👉 Découvrez nos produits de paillis de bois
+**👉 Découvrez nos produits de paillis de bois**
 
 **3.2 Pulvérisateurs de jardin**
 
