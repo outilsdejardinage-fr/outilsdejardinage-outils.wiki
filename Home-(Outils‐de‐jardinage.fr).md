@@ -122,7 +122,7 @@ Ce wiki est ouvert aux contributions. Vous pouvez :
 
 **Conclusion**
 
-Outils-de-jardinage.fr n'est pas seulement une boutique en ligne : elle aspire à un changement fondamental. Nous essayons d'élever la pratique du jardinage en la facilitant, en la rationalisant et en la rendant respectueuse de l'environnement. Vous pouvez, avec l'aide de nos copeaux de bois, pulvérisateurs et chariots de jardinage, maintenir facilement votre espace vert.
+Outils-de-jardinage.fr n’est pas qu’une boutique en ligne : c’est un projet qui vise à rendre le jardinage plus simple, plus efficace et plus respectueux de la nature. Grâce à nos sécateurs, pulvérisateurs et gants de jardinage, vous disposez des bases solides pour entretenir vos espaces verts en toute sérénité.
 
 👉 Consultez le site officiel : https://www.outils-de-jardinage.fr/
 
