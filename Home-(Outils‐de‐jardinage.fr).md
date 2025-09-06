@@ -88,33 +88,33 @@ Pour entretenir correctement les outils :
 
 Rangez les outils dans un endroit où l'humidité ne peut pas les atteindre. Conseils simples :
 
-**Planifiez le travail pour chaque saison.**
+* Planifiez le travail pour chaque saison.
 
-**Utilisez des paillis pour conserver l'eau.**
+* Utilisez des paillis pour conserver l'eau.
 
-**Utilisez toujours les bons outils pour éviter la fatigue.**
+* Utilisez toujours les bons outils pour éviter la fatigue.
 
 **Ressources supplémentaires**
 
 En plus des produits mentionnés, Outils-de-jardinage.fr publie :
 
-**Des guides détaillés (par exemple, comment choisir un sécateur, comment pailler un potager),**
+* Des guides détaillés (par exemple, comment choisir un sécateur, comment pailler un potager),
 
-**Des comparaisons de produits équitables,**
+* Des comparaisons de produits équitables,
 
-**Des articles pratiques concernant l'entretien du sol, la taille et le contrôle des ravageurs.**
+* Des articles pratiques concernant l'entretien du sol, la taille et le contrôle des ravageurs.
 
 **Contribution et communauté**
 
 Ce wiki est ouvert aux contributions. Vous pouvez :
 
-**Suggérer des articles à ajouter,**
+* Suggérer des articles à ajouter,
 
-**Commenter vos expériences avec les produits,**
+* Commenter vos expériences avec les produits,
 
-**Signaler les éléments à améliorer.**
+* Signaler les éléments à améliorer.
 
-**Objectif : construire une communauté de jardiniers passionnés qui s'entraident.**
+* Objectif : construire une communauté de jardiniers passionnés qui s'entraident.
 
 **Conclusion**
 
