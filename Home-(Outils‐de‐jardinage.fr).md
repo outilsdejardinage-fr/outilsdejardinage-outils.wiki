@@ -72,8 +72,6 @@ Nos gants allient résistance et confort, avec des matériaux respirants et soli
 
 👉 Exemple de produit : [Gants de jardinage confortables et résistants](https://www.outils-de-jardinage.fr/products/gants-jardinage-anti-coupure-titanum-pro)
 
-**👉 Explorez nos chariots de jardinage**
-
 🔧 Conseils pratiques en jardinage
 
 Prendre soin des outils de jardin est tout aussi important que le travail réalisé avec eux.
