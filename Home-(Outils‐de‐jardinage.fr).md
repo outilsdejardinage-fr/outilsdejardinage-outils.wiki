@@ -74,7 +74,7 @@ Nos gants allient résistance et confort, avec des matériaux respirants et soli
 
 **👉 Explorez nos chariots de jardinage**
 
-**🔧 Conseils pratiques en jardinage**
+🔧 Conseils pratiques en jardinage
 
 Prendre soin des outils de jardin est tout aussi important que le travail réalisé avec eux.
 
